@@ -5,13 +5,18 @@
 			"type": "cppdbg",
 			"request": "launch",
 			"program": "${fileDirname}/${fileBasenameNoExtension}",
-			"args": [],
+			"args": [
+				"<",
+				"${workspaceFolder}/.miscellaneous/input.txt",
+				">",
+				"${workspaceFolder}/.miscellaneous/output.txt"
+			],
 			"stopAtEntry": false,
 			"cwd": "${fileDirname}",
 			"environment": [],
 			"externalConsole": true,
 			"MIMode": "lldb",
-			"preLaunchTask": "Compile and Run C++",
+			"preLaunchTask": "C/C++: g++ build active file",
 			"postDebugTask": "Remove C++ Executable"
 		},
 		{
