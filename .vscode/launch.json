@@ -5,16 +5,21 @@
 			"type": "cppdbg",
 			"request": "launch",
 			"program": "${fileDirname}/${fileBasenameNoExtension}",
-			"args": [
-				"<",
-				"${workspaceFolder}/.miscellaneous/input.txt",
-				">",
-				"${workspaceFolder}/.miscellaneous/output.txt"
+			"args": [],
+			"setupCommands": [
+				{
+					"description": "Read debugger input from input.txt",
+					"text": "settings set target.input-path '${workspaceFolder}/.miscellaneous/input.txt'"
+				},
+				{
+					"description": "Write debugger output to output.txt",
+					"text": "settings set target.output-path '${workspaceFolder}/.miscellaneous/output.txt'"
+				}
 			],
 			"stopAtEntry": false,
 			"cwd": "${fileDirname}",
 			"environment": [],
-			"externalConsole": true,
+			"externalConsole": false,
 			"MIMode": "lldb",
 			"preLaunchTask": "C/C++: g++ build active file",
 			"postDebugTask": "Remove C++ Executable"
