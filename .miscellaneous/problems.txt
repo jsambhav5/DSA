@@ -2401,3 +2401,6 @@ Revised 3:
 
 	Day - 777:
 	202. LeetCode 283  : Move Zeroes
+
+	Day - 778:
+	203. LeetCode 136  : Single Number
