@@ -2404,3 +2404,6 @@ Revised 3:
 
 	Day - 778:
 	203. LeetCode 136  : Single Number
+
+    Day - 779:
+	204. TUF+          : Linear Search
