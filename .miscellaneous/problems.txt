@@ -2417,3 +2417,6 @@ Revised 4:
 
     Day - 782:
     3.   LeetCode 206  : Reverse Linked List
+
+    Day - 783:
+    4.   LeetCode 142  : Linked List Cycle 2
