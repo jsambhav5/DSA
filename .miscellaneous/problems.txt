@@ -2420,3 +2420,6 @@ Revised 4:
 
     Day - 783:
     4.   LeetCode 142  : Linked List Cycle 2
+
+    Day - 784:
+    5.   LeetCode 2095 : Delete the Middle Node of a Linked List
