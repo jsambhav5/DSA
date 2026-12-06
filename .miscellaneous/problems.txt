@@ -2423,3 +2423,6 @@ Revised 4:
 
     Day - 784:
     5.   LeetCode 2095 : Delete the Middle Node of a Linked List
+
+    Day - 785:
+    6.   LeetCode 61   : Rotate List
