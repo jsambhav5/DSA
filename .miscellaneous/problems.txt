@@ -2430,5 +2430,8 @@ Revised 4:
     Day - 786:
     7.   LeetCode 735  : Asteroid Collision
 
-    Day - 388:
+    Day - 787:
     8.   LeetCode 455  : Assign Cookies
+
+	Day - 788:
+    9.   LeetCode 55   : Jump Game
