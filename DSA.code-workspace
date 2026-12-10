@@ -32,6 +32,8 @@
 			"vector": "cpp",
 		},
 		"java.debug.settings.onBuildFailureProceed": true,
+		"editor.defaultFormatter": "esbenp.prettier-vscode",
+		"editor.formatOnSave": true,
 	},
 	"launch": {
 		"version": "0.2.0",
