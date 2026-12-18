@@ -2459,3 +2459,6 @@ Revised 4:
 
     Day - 796:
     17.  LeetCode 460  : LFU Cache
+
+	Day - 797:
+	18.  LeetCode 1192 : Critical Connections in a Network
