@@ -2462,3 +2462,7 @@ Revised 4:
 
 	Day - 797:
 	18.  LeetCode 1192 : Critical Connections in a Network
+
+    Day - 798:
+    19.  LeetCode 421  : Maximum XOR of Two Numbers in an Array
+	
