@@ -2472,3 +2472,7 @@ Revised 4:
 	
     Day - 800:
 	21.  LeetCode 131  : Palindrome Partitioning
+
+    Day - 801:
+	22.  LeetCode 38   : Count and Say
+	
