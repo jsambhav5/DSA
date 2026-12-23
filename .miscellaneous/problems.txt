@@ -2475,4 +2475,10 @@ Revised 4:
 
     Day - 801:
 	22.  LeetCode 38   : Count and Say
+
+	Day - 802:
+	23.  LeetCode 876  : Middle of the Linked List
+
+	Day - 803:
+    24.  LeetCode 237  : Delete Node In A LinkedList
 	
