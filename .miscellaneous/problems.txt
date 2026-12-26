@@ -2483,3 +2483,6 @@ Revised 4:
 	
     Day - 804:
     25.  TUF+          : Deletion of the Head of LL
+
+    Day - 805:
+    26.  TUF+          : Find Number of Rotaions in Rotated Sorted Array
