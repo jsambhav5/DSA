@@ -2502,3 +2502,5 @@ Revised 4:
     Day - 810:
     31.  LeetCode 2220 : Minimum Bit Flips to Convert Number
 	
+	Day - 811:
+	32.  LeetCode 231  : Power of Two
