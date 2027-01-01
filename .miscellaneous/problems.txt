@@ -2504,3 +2504,6 @@ Revised 4:
 	
 	Day - 811:
 	32.  LeetCode 231  : Power of Two
+
+	Day - 812:
+	33.  LeetCode 1523 : Count Odd Numbers in an Interval Range
